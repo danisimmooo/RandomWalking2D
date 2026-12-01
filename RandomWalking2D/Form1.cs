@@ -32,6 +32,8 @@ namespace RandomWalking2D
         {
             InitializeComponent();
 
+            this.MaximizeBox = false;
+
             this.DoubleBuffered = true;
             EnableDoubleBuffering(pnlCanvas);
             EnableDoubleBuffering(pnlHistogram);
